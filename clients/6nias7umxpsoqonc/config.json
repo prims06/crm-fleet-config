@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "configVersion": 2,
+  "configVersion": 3,
   "product": "crm",
   "client": {
     "id": "sawa",
@@ -54,8 +54,8 @@
   },
   "subscription": {
     "startsAt": "2026-10-09",
-    "expiresAt": "2026-11-19",
-    "months": null,
+    "expiresAt": "2027-02-22",
+    "months": 1,
     "reminderDays": 30,
     "subscription_id": "SUB-000002",
     "product_id": "crm",
@@ -63,15 +63,15 @@
     "plan_id": "SUR_MESURE",
     "plan_token_id": 3,
     "kind": "renewal",
-    "entitlement_version": 2,
-    "valid_until": "2026-11-19",
+    "entitlement_version": 3,
+    "valid_until": "2027-02-22",
     "status": "ACTIVE",
     "grace_period_days": 0,
     "on_expiry": "EXPIRED_READ_ONLY",
     "license_key_version": 1
   },
   "license": {
-    "enc": "r3Fe8Xwa+k9/ab7l9TDLjnurIE2l8rH0qrMQsrIsf/pat0Y4l6qNWgdmxNYptE7g8Ip4NVmrJOPW7I4UEeeKgLnBWjxalvseZAgZxNfr6A0sPBROebjQlaxX72VOL3d/kYFF0tYc",
+    "enc": "n4oceVELJLbQAUG4MIzY85rR0ihGN8OzmdCtlTlW/u7BAzedb4wOWIEIwVum/TjLBmH+sxXSvSP2aoOdf9epBxn5C1ydLAuF29A91WO0uTLk2Azsbl5qGnjvCt/7iP6EaRlHoo5x",
     "key_version": 1
   },
   "license_plans": [
