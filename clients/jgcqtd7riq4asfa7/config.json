@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "configVersion": 1,
+  "product": "crm",
+  "client": {
+    "id": "essaicrm2912",
+    "slug": "jgcqtd7riq4asfa7",
+    "name": "Essai Console ERP 2912",
+    "shortName": "Essai Console ERP 2912",
+    "description": "",
+    "slogan": "",
+    "tagline": ""
+  },
+  "company": {
+    "legalName": "Essai Console ERP 2912",
+    "phone": "",
+    "email": "",
+    "address": "",
+    "city": "",
+    "siege": "",
+    "rccm": "",
+    "niu": "",
+    "capitalSocial": "",
+    "bankAccount": "",
+    "bankAgency": ""
+  },
+  "invoicing": {
+    "currency": "XAF",
+    "currencySymbol": "FCFA",
+    "invoiceTitle": "",
+    "receiptFooter": ""
+  },
+  "tenant": {
+    "prefix": "essaicrm2912_",
+    "localDbName": "essaicrm2912_db"
+  },
+  "branding": {
+    "brand": "#0E7490",
+    "logo": null,
+    "icon": null,
+    "cover": null
+  },
+  "locale": {
+    "default": "fr",
+    "available": [
+      "fr"
+    ]
+  },
+  "state": {
+    "enabled": true,
+    "message": ""
+  },
+  "settings": {
+    "sessionMaxAgeHours": 24,
+    "idleLockMinutes": 0,
+    "pinRequired": false
+  },
+  "auth": {
+    "recoveryCodeHash": "893f12bf44f19c23276a1423c7953ce8f0e3d69fd3868edd2fa551975ffc9495",
+    "recoveryCodeVersion": 1
+  },
+  "supabase": {
+    "enc": "OJh3t3rpbKN1dvH1IxKKro+N+S5FtjStteYmX0ep+xUcakZKM8+WOMYqY8hPIcXoGKwTx/CxaEzialMVrwGS0YSLizxevjWHY60BUCkwS1G2cOiJ0m69P7XyFgYVe0zn26ZTnRcDo9SgXOrbd9/qbkzLnXH48XMF5U/dJcmtAWUR444uq4FU0UHts5qYkcGMOBaOxZh4viHQWD7r+vPK35Spu8S+WGa5aNUjWGWfVvSLmw14DRh+Z6kSLm6XKGAlnC7E4I3A4hK40YnkMJYYOcZTIYIqlLpG/EGXYG30uaP6DuQkCEwKr+az7CRjkjC2LTx+SegLgkgTy0OCPrE2wFFlbjbjwqBOcQWhbBE1VFK9nUX2pSVgJleW1eNnInRfEAs/fI2VomNcKS5I/v+yGIH5Zwc7OaKumpBPiePeqFe5CFQyqU0lQbnizYxHGcjvFP1OVn6xDAOgq8DkD8VJ5gqguio8ipgWmypLUgWjU1IJYG0Zb3rtzy0IDBKiSmNcEDlypLSKOECbDgMQPM26NysujtKFNzt9oB85VKOkmxuB3rZrbzxV5TBm8T7vi+ABLZ2KeA=="
+  },
+  "license": {
+    "enc": "25fV61Z0F4k60yzmm/c4aRn4aQ4Cco7hYyAMPOPMyPEveOr51H+OXsHtBaNyrGG5uzWjQ81YaPYkuXlBpB9AGzURNm9YxRQONSNWVQw2pTOh0KTAn/KKddzaZu7OnRxf7vl3OuAi",
+    "key_version": 1
+  },
+  "license_plans": [],
+  "subscription_support": {}
+}
