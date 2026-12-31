@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "configVersion": 1,
+  "configVersion": 2,
   "product": "crm",
   "client": {
     "id": "essaicoupe2912",
@@ -9,7 +9,7 @@
     "shortName": "Essai Console Coupure 2912",
     "description": "",
     "slogan": "",
-    "tagline": "Essai deux"
+    "tagline": "Essai un"
   },
   "company": {
     "legalName": "Essai Console Coupure 2912",
@@ -63,7 +63,7 @@
     "enc": "L5xasHXTNwacRtUNXv5P2CoafHei5WC1PkGqsBFbrklLo0Ag7/8VRJx/r045dXNty6SVLmEjLGJfROjHvdiG1cSfJ7LGAQxc4NE80pj+zRhds7V8VxGop84bj5d6rtblsr2Jaf/t/CC2/ByvgKvl+n3gNiFr3hu/4vWjJ8syvoPF9va4NPkbwB/COgxeQ97tIP03/S3EhBj3eWmSumthT4T1P/KekCTUp4+cIlNRcPcBhILfe/hZ/39FBUnpa8Ce8l4Zly+POwLMIH42J3rh1QC1NvzLzb61jQlnWhYCei2+s4Q9r5YzdEENwx8xyY2rTdf9cGoWlkxVYbIOsBwQnqYFUltxlgNGNcS5sduccAkxg93CEj1AuwzjBnXkGo2xW5BC+JnZokfe8KDi+Y7BJaHmGxfvTcCgm1J8UpI+Xj6vcZa7ZXAmr8E7UEPGs0hSo3lQN9p/QVV0wMkfV83slaxoarmAmEdBpCYfaeFTfnygvgHawMtObzHEoa35oND6HVrpzt5otMPm60ng0CKT2vF3iIKEGDbI/QyOuUzM1iWndPNJsLnyd/jfCk2dfYTVzAU0HS3e"
   },
   "license": {
-    "enc": "Vr0hwjFCvkNJ71B3LdxFD3j62l4NZ0CSzS/84UOYhwaTNGUFO2EIvwvq5yJwiyghTgYKvHqUB90NITTvxXJRyzYC0ctC5+qx/KUP4Kx6kYTQdZWD3VeU4cKXtIIW1AqNcIY1fUrC",
+    "enc": "5KJjCzf3bngc8tINvjmQLsfo7kU+inp9MCUw552MlbCeFjbQGl/bVENTXWoTTjWj7l2jf2NoR2GENIgrK7A7As2c5J5nhhkKg/LQGtYOik/hrHYdFf0r0S5EfqjJauGmDRup5tup",
     "key_version": 1
   },
   "license_plans": [
