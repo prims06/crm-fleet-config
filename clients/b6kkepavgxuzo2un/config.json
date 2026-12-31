@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "configVersion": 3,
+  "configVersion": 4,
   "product": "crm",
   "client": {
     "id": "essaicoupe2912",
@@ -9,7 +9,7 @@
     "shortName": "Essai Console Coupure 2912",
     "description": "",
     "slogan": "",
-    "tagline": "Essai deux"
+    "tagline": "Essai un"
   },
   "company": {
     "legalName": "Essai Console Coupure 2912",
