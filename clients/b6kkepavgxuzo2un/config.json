@@ -1,0 +1,158 @@
+{
+  "schema": 1,
+  "configVersion": 1,
+  "product": "crm",
+  "client": {
+    "id": "essaicoupe2912",
+    "slug": "b6kkepavgxuzo2un",
+    "name": "Essai Console Coupure 2912",
+    "shortName": "Essai Console Coupure 2912",
+    "description": "",
+    "slogan": "",
+    "tagline": "Essai deux"
+  },
+  "company": {
+    "legalName": "Essai Console Coupure 2912",
+    "phone": "",
+    "email": "",
+    "address": "",
+    "city": "",
+    "siege": "",
+    "rccm": "",
+    "niu": "",
+    "capitalSocial": "",
+    "bankAccount": "",
+    "bankAgency": ""
+  },
+  "invoicing": {
+    "currency": "XAF",
+    "currencySymbol": "FCFA",
+    "invoiceTitle": "",
+    "receiptFooter": ""
+  },
+  "tenant": {
+    "prefix": "essaicoupe2912_",
+    "localDbName": "essaicoupe2912_db"
+  },
+  "branding": {
+    "brand": "#0E7490",
+    "logo": null,
+    "icon": null,
+    "cover": null
+  },
+  "locale": {
+    "default": "fr",
+    "available": [
+      "fr"
+    ]
+  },
+  "state": {
+    "enabled": true,
+    "message": ""
+  },
+  "settings": {
+    "sessionMaxAgeHours": 24,
+    "idleLockMinutes": 0,
+    "pinRequired": false
+  },
+  "auth": {
+    "recoveryCodeHash": "f7acf1d151a2792dc3ba250bc9bc459f622cad58b423213c8c9dfdcf079feb37",
+    "recoveryCodeVersion": 1
+  },
+  "supabase": {
+    "enc": "L5xasHXTNwacRtUNXv5P2CoafHei5WC1PkGqsBFbrklLo0Ag7/8VRJx/r045dXNty6SVLmEjLGJfROjHvdiG1cSfJ7LGAQxc4NE80pj+zRhds7V8VxGop84bj5d6rtblsr2Jaf/t/CC2/ByvgKvl+n3gNiFr3hu/4vWjJ8syvoPF9va4NPkbwB/COgxeQ97tIP03/S3EhBj3eWmSumthT4T1P/KekCTUp4+cIlNRcPcBhILfe/hZ/39FBUnpa8Ce8l4Zly+POwLMIH42J3rh1QC1NvzLzb61jQlnWhYCei2+s4Q9r5YzdEENwx8xyY2rTdf9cGoWlkxVYbIOsBwQnqYFUltxlgNGNcS5sduccAkxg93CEj1AuwzjBnXkGo2xW5BC+JnZokfe8KDi+Y7BJaHmGxfvTcCgm1J8UpI+Xj6vcZa7ZXAmr8E7UEPGs0hSo3lQN9p/QVV0wMkfV83slaxoarmAmEdBpCYfaeFTfnygvgHawMtObzHEoa35oND6HVrpzt5otMPm60ng0CKT2vF3iIKEGDbI/QyOuUzM1iWndPNJsLnyd/jfCk2dfYTVzAU0HS3e"
+  },
+  "license": {
+    "enc": "Vr0hwjFCvkNJ71B3LdxFD3j62l4NZ0CSzS/84UOYhwaTNGUFO2EIvwvq5yJwiyghTgYKvHqUB90NITTvxXJRyzYC0ctC5+qx/KUP4Kx6kYTQdZWD3VeU4cKXtIIW1AqNcIY1fUrC",
+    "key_version": 1
+  },
+  "license_plans": [
+    {
+      "id": 1,
+      "code": "SUR_MESURE",
+      "label": "Sur mesure",
+      "modules": [
+        "CORE",
+        "CRM",
+        "SALES",
+        "PURCHASING",
+        "INVENTORY",
+        "FINANCE",
+        "ACCOUNTING",
+        "SERVICE",
+        "PROJECTS",
+        "MAINTENANCE",
+        "IMPORT",
+        "AUTOMATION",
+        "INTEGRATIONS",
+        "REPORTING"
+      ],
+      "capabilities": [
+        "BARCODE",
+        "QR",
+        "SALES",
+        "QUOTATIONS",
+        "SALES_ORDERS",
+        "DELIVERY",
+        "INVOICING",
+        "CUSTOMER_RETURNS",
+        "CREDIT_NOTES",
+        "MULTI_PAYMENT",
+        "CREDIT_SALES",
+        "CUSTOMER_CREDIT_LIMIT",
+        "PRICE_LISTS",
+        "CUSTOMER_SPECIFIC_PRICES",
+        "DISCOUNTS",
+        "SALES_APPROVALS",
+        "PURCHASING",
+        "PURCHASE_REQUESTS",
+        "PURCHASE_ORDERS",
+        "GOODS_RECEIPTS",
+        "SUPPLIER_INVOICES",
+        "SUPPLIER_RETURNS",
+        "PURCHASE_APPROVALS",
+        "MULTI_CURRENCY_PURCHASING",
+        "INVENTORY",
+        "MULTI_WAREHOUSE",
+        "MULTI_LOCATION",
+        "STOCK_RESERVATION",
+        "STOCK_TRANSFER",
+        "INVENTORY_COUNT",
+        "LOT_TRACKING",
+        "SERIAL_TRACKING",
+        "EXPIRATION_TRACKING",
+        "NEGATIVE_STOCK",
+        "STOCK_VALUATION",
+        "CASH",
+        "CASH_SESSIONS",
+        "MULTI_CASH_REGISTER",
+        "BANK_ACCOUNTS",
+        "MOBILE_MONEY",
+        "CHEQUES",
+        "FINANCIAL_TRANSFERS",
+        "BANK_RECONCILIATION",
+        "CASH_RECONCILIATION",
+        "ACCOUNTING",
+        "SERVICES",
+        "CONTRACTS",
+        "FIELD_SERVICE",
+        "EQUIPMENT",
+        "WARRANTY",
+        "PROJECTS",
+        "TASKS",
+        "TIMESHEETS",
+        "MAINTENANCE",
+        "INSTALLATION",
+        "IMPORT",
+        "ERP_MIGRATION",
+        "AUTOMATION",
+        "NOTIFICATIONS",
+        "APPROVAL_ENGINE",
+        "API",
+        "EXTERNAL_PRODUCT_ENRICHMENT",
+        "ADVANCED_REPORTING"
+      ]
+    }
+  ],
+  "subscription_support": {}
+}
